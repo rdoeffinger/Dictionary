@@ -85,7 +85,7 @@ android {
         applicationId 'de.reimardoeffinger.quickdic'
         multiDexEnabled = true
         targetSdkVersion 37
-        resourceConfigurations += ['de', 'es', 'eu', 'fr', 'it', 'ja', 'pt', 'pt-rBR', 'ru', 'tr', 'zh-rCN']
+        resourceConfigurations += ['de', 'es', 'eu', 'fr', 'it', 'ja', 'pt', 'pt-rBR', 'ru', 'tr', 'zh-rCN', 'zh-rTW']
         minSdkVersion 23
     }
     compileOptions {

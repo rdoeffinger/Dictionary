@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Global. -->
+    <string name="about">關於 QuickDic</string>
+    <string name="settings">設定</string>
+    <string name="help">說明</string>
+    <string name="reportIssue">回報問題</string>
+    <string name="browserDownload">在瀏覽器中下載</string>
+    <string name="no_dict_file">請在設定中指定預設字典。</string>
+
+    <!-- DictionaryManagerActivity -->
+    <string name="dictionaryManager">字典管理</string>
+    <string name="dictionariesOnDevice">裝置上的字典</string>
+    <string name="downloadableDictionaries">可下載的字典</string>
+    <string name="sortDicts">排序字典</string>
+    <string name="downloadButton">%.1fMB</string>
+    <string name="updateAvailable">有更新！</string>
+    <string name="moveToTop">移到最上方</string>
+    <string name="deleteDictionary">刪除字典</string>
+    <string name="indexInfo">%1$s：%2$,d 個單字</string>
+    <string name="managerShow">顯示</string>
+    <string name="managerHide">隱藏</string>
+    <string name="error">錯誤</string>
+    <string name="unableToReadDictionaryDir">無法讀取字典目錄：\n%1$s\n\nAndroid 外部儲存空間目錄：\n%2$s</string>
+
+    <!-- Download. -->
+    <string name="downloadFailed">下載失敗：\n%s。</string>
+    <string name="downloadManagerQueryFailed">無法查詢下載管理員。\n下載管理員是否已停用或未安裝？</string>
+    <string name="downloadManagerQueryPermissionDenied">網際網路權限遭拒</string>
+    <string name="unzippingDictionary">正在解壓縮字典：\n%s</string>
+    <string name="unzippingFailed">解壓縮失敗：\n%s</string>
+    <string name="installationFinished">安裝完成：\n%s。</string>
+    <string name="notWritable">無法寫入字典位置 %s，請在設定中變更。</string>
+    <string name="downloadFailedNoNetwork">下載失敗：沒有網路連線。</string>
+    <string name="downloadFailedNoWifi">下載失敗：需要 Wi-Fi 連線。</string>
+
+    <!-- DictionaryActivity -->
+    <string name="searchText">搜尋文字</string>
+    <string name="selectDictionary">選擇字典…</string>
+    <string name="addToWordList">加入單字清單：%s</string>
+    <string name="searchForSelection">搜尋：%s</string>
+    <string name="failedAddingToWordList">無法加入單字清單：%s</string>
+    <string name="invalidDictionary">無效的字典：檔案：%1$s，錯誤：%2$s</string>
+    <string name="noSearchResults">沒有搜尋結果。</string>
+    <string name="aboutDictionary">關於字典</string>
+    <string name="fontFailure">字型載入失敗：%s</string>
+    <string name="seeAlso">另見：%1$s（%2$s）</string>
+    <string name="speak">朗讀</string>
+    <string name="speak_left">朗讀左側</string>
+    <string name="speak_right">朗讀右側</string>
+    <string name="nextWord">下一個單字</string>
+    <string name="previousWord">上一個單字</string>
+    <string name="randomWord">隨機單字</string>
+    <string name="TTSbroken">此裝置上的文字轉語音（TTS）無法正常運作</string>
+
+    <!-- About dictionary. -->
+    <string name="dictionaryPath">檔案：%s</string>
+    <string name="dictionarySize">大小：%,d 位元組</string>
+    <string name="dictionaryCreationTime">建立時間：%tc</string>
+    <string name="indexName">索引：%s</string>
+    <string name="mainTokenCount">單字數：%,d</string>
+    <string name="sources">來源</string>
+    <string name="sourceInfo">%1$s：%2$,d 個詞條</string>
+
+    <!-- About. -->
+    <string name="contactMe">如果您正在使用 QuickDic，我很樂意收到您的來信。
+  很抱歉，由於字典內容是由其他來源產生，我無法對其負責（排版除外）。
+  歡迎將意見、建議、錯誤回報，或只是簡單的問候寄至：</string>
+    <string name="webPage">如需更多資訊，請參閱：</string>
+    <string name="contributionsFrom">貢獻者：</string>
+    <string name="license">QuickDic 包含 Google 擁有著作權的程式碼，並以 Apache 2.0 授權條款發布。</string>
+
+    <!-- Preferences -->
+
+    <string name="none">無</string>
+    <string name="defaultDicTitle">預設字典</string>
+    <string name="defaultDicSummary">未指定其他字典時開啟的字典。</string>
+    <string name="quickdicDirectoryTitle">QuickDic 目錄</string>
+    <string name="quickdicDirectorySummary">QuickDic 存放字典的目錄（留空則使用外部儲存空間上預設的 quickDic 資料夾）。</string>
+    <string name="choose">選擇</string>
+    <string name="wordListFileTitle">單字清單檔案</string>
+    <string name="wordListFileSummary">單字清單內容要附加寫入的本機檔案。</string>
+    <string name="fontTitle">字典字型</string>
+    <string name="fontSummary">用來顯示字典的字型。</string>
+    <string name="fontSizeTitle">字型大小</string>
+    <string name="fontSizeSummary">字典各列的字型大小。</string>
+    <string name="saveOnlyFirstSubentryTitle">只儲存第一個子詞條</string>
+    <string name="saveOnlyFirstSubentrySummary">若詞條含有多個子詞條，只將第一個寫入單字清單。</string>
+    <string name="clickOpensContextMenuTitle">點選時開啟操作選單</string>
+    <string name="clickOpensContextMenuSummary">點選詞條時開啟操作選單（長按一律會開啟操作選單）。</string>
+    <string name="showPrevNextButtonsTitle">顯示上/下按鈕</string>
+    <string name="showPrevNextButtonsSummary">在字典檢視畫面中顯示或隱藏「上一個單字」和「下一個單字」按鈕。</string>
+    <string name="themeTitle">介面主題</string>
+    <string name="themeSummary">使用者介面的色彩主題。</string>
+    <string name="chosenNotWritable">無法寫入所選目錄，請嘗試下列其中一個</string>
+
+    <string name="historySizeTitle">搜尋歷史紀錄筆數</string>
+    <string name="historySizeSummary">要儲存及顯示的搜尋歷史紀錄筆數。</string>
+
+    <string name="commandHandlingTitle">維基詞典指令</string>
+    <string name="commandHandlingSummary">如何處理字典詞條中的維基詞典指令。</string>
+
+    <string name="wifiOnlyTitle">僅透過 Wi-Fi 下載</string>
+    <string name="wifiOnlySummary">只在連上 Wi-Fi 時允許下載字典。</string>
+
+</resources>
